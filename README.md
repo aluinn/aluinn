@@ -1,4 +1,4 @@
-# Hi, I'm Aluinn 
+# Aluinn McDonald
 
 **UCL History & Philosophy of Science student | Pursuing a career in finance and technology**
 
