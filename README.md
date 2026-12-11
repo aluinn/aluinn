@@ -42,11 +42,11 @@ I study **History & Philosophy of Science at UCL**, and I'm fascinated by how te
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🔴 [**Jezero Rover Agent**](https://github.com/aluinn/REPO-NAME) | Mars rover agent simulation that explores Jezero and assesses habitability | Python · AI Agents |
+| 🛰️ [**Perigee**](https://github.com/aluinn/Perigee) | Storm-driven satellite drag and reentry prediction backtest | Python · Data |
+| 🗺️ [**STS Interactive Map**](https://github.com/aluinn/REPO-NAME) | Interactive map of the history and philosophy of science | JavaScript · Claude Code |
 | 🖐️ [**PalmPilot**](https://github.com/aluinn/PalmPilot) | Fly a Ryze Tello drone with hand gestures | Python · OpenCV · MediaPipe |
 | 👁️ [**Glance**](https://github.com/aluinn/glance) | Control your Mac with eye movement and a finger pinch | Python · Computer Vision |
-| 🛰️ [**Perigee**](https://github.com/aluinn/Perigee) | Storm-driven satellite drag and reentry prediction backtest | Python · Data |
-| 🌾 [**Tello Drought Monitor**](https://github.com/aluinn/tello-drought-monitor-learning) | Real-time vegetation-stress monitoring from a drone camera | Python · OpenCV |
-| 🎧 [**Spotify Financial Analysis**](https://github.com/aluinn/spotify-financial-analysis) | Growth, revenue, profitability and free cash flow, 2021–2025 | Jupyter · Finance |
 | 🛍️ **Trim** | AI tool for vintage and charity shops (hackathon, 2nd place) | AI · Vision |
 
 ## 🧰 Toolbox
