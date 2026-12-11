@@ -40,13 +40,14 @@ I study **History & Philosophy of Science at UCL**, and I'm fascinated by how te
 
 ## 🚀 Featured projects
 
-| Project | What it does | Stack |
+| Project | What it does | Links |
 |---|---|---|
-| 🔴 [**Jezero Rover Agent**](https://github.com/aluinn/REPO-NAME) | Mars rover agent simulation that explores Jezero and assesses habitability | Python · AI Agents |
-| 🛰️ [**Perigee**](https://github.com/aluinn/Perigee) | Storm-driven satellite drag and reentry prediction backtest | Python · Data |
-| 🗺️ [**STS Interactive Map**](https://github.com/aluinn/REPO-NAME) | Interactive map of the history and philosophy of science | JavaScript · Claude Code |
-| 🖐️ [**PalmPilot**](https://github.com/aluinn/PalmPilot) | Fly a Ryze Tello drone with hand gestures | Python · OpenCV · MediaPipe |
-| 👁️ [**Glance**](https://github.com/aluinn/glance) | Control your Mac with eye movement and a finger pinch | Python · Computer Vision |
+| 🛰️ **OVERHEAD** | Live web app showing the satellites, Starlink and debris above you right now | [Live demo](https://overhead-omega.vercel.app) |
+| 🔴 **Jezero Rover Agent** | Mars rover agent simulation that explores Jezero and assesses habitability | [Live demo](https://mars-agent-blond.vercel.app) |
+| 🌍 **Perigee** | Storm-driven satellite drag and reentry prediction backtest | [Live demo](https://perigee-psi.vercel.app) · [Code](https://github.com/aluinn/Perigee) |
+| 🗺️ **STS Interactive Map** | Interactive map of the history and philosophy of science | [Code](https://github.com/aluinn/STS-interactive-map) |
+| 🖐️ **PalmPilot** | Fly a Ryze Tello drone with hand gestures | [Code](https://github.com/aluinn/PalmPilot) |
+| 👁️ **Glance** | Control your Mac with eye movement and a finger pinch | [Code](https://github.com/aluinn/glance) |
 | 🛍️ **Trim** | AI tool for vintage and charity shops (hackathon, 2nd place) | AI · Vision |
 
 ## 🧰 Toolbox
