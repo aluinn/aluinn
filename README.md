@@ -68,5 +68,12 @@ Always up for hackathons, collabs and good conversations about AI, science and m
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aluinn)
+[![X](https://img.shields.io/badge/-@notaluinn-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/notaluinn)
+
+
+<div align="center">
+
+
+</div>
 
 </div>
