@@ -2,9 +2,11 @@
 
 # Aluinn
 
-**UCL History & Philosophy of Science · Builder · Producer**
+<a href="https://github.com/aluinn">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=UCL+student+%7C+History+%26+Philosophy+of+Science;I+build+with+AI%2C+drones+and+data;Hackathon+regular+%E2%80%94+2nd+place+at+Grok+Bot+London;Founder+%7C+Music+producer+%7C+LEGO+enjoyer" alt="Typing intro" />
+</a>
 
-*I build with AI, drones and data.*
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aluinn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aluinn)
 [![Followers](https://img.shields.io/github/followers/aluinn?style=for-the-badge&logo=github&color=24243e)](https://github.com/aluinn)
@@ -12,6 +14,8 @@
 ![Spotify](https://img.shields.io/badge/Spotify-250k%2B_streams-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
 
 </div>
+
+---
 
 ---
 
