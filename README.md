@@ -3,6 +3,7 @@
 # Aluinn McDonald 
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&repeat=true&lines=UCL+student+%7C+History+%26+Philosophy+of+Science;I+build+with+AI%2C+drones+and+data;Hackathon+regular+%E2%80%94+2nd+place+at+Grok+Bot+London;Founder+%7C+Music+producer" alt="Typing intro" />
+  
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aluinn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aluinn)
