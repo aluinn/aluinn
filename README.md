@@ -2,10 +2,11 @@
 
 # Aluinn McDonald 
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&repeat=true&lines=UCL+student+%7C+History+%26+Philosophy+of+Science;I+build+with+AI%2C+drones+and+data;Hackathon+regular+%E2%80%94+2nd+place+at+Grok+Bot+London;Founder+%7C+Music+producer" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&repeat=true&lines=Co-founder+%26+researcher+at+Orion+Cognition;UCL+student+%7C+History+%26+Philosophy+of+Science;I+build+with+AI%2C+drones+and+data;Hackathon+regular+%E2%80%94+2nd+place+at+Grok+Bot+London;Founder+%7C+Music+producer" alt="Typing intro" />
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aluinn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aluinn)
+[![Orion Cognition](https://img.shields.io/badge/Orion_Cognition-Co--founder-0b0c0f?style=for-the-badge)](https://www.orioncognition.co.uk/)
 [![Followers](https://img.shields.io/github/followers/aluinn?style=for-the-badge&logo=github&color=24243e)](https://github.com/aluinn)
 ![Hackathon](https://img.shields.io/badge/Grok_Bot_London_Hackathon-2nd_Place-7c3aed?style=for-the-badge)
 ![Spotify](https://img.shields.io/badge/Spotify-250k%2B_streams-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
@@ -14,18 +15,16 @@
 
 ---
 
----
-
 ## 👋 About me
 
 I study **History & Philosophy of Science at UCL**, and I'm fascinated by how technology shapes knowledge, markets and society. I turn that curiosity into things you can run: AI tools, computer-vision drone projects and data analysis.
 
+- 🌌 Co-founder and researcher at **[Orion Cognition](https://www.orioncognition.co.uk/)**, an AI research group in London ([GitHub](https://github.com/orioncognition) · [Projects](https://www.orioncognition.co.uk/projects))
 - 🏆 **2nd place**, Grok Bot Commerce London Hackathon, with **Trim**, an AI tool for vintage and charity shops
-- 🔬 AI researcher at **Nexus Labs @ UCL**
+- 🔬 AI researcher at **[Nexus Labs @ UCL](https://studentsunionucl.org/clubs-societies/artificial-intelligence-society)**, UCL AI Society's student-led research division
 - 👕 Founder of **Kori Club**, a drop-based sustainable clothing brand
-- 🧭 Building **Praxis**, an organisational platform for digital-asset holders
+- 🧭 Building **[Praxis](https://praxis-investment-intelligence.vercel.app)**, an organisational platform for digital-asset holders
 - 🎛️ Independent artist and producer
-
 
 ## 🔭 What I'm up to
 
@@ -68,11 +67,5 @@ Always up for hackathons, collabs and good conversations about AI, science and m
 
 [![LinkedIn](https://img.shields.io/badge/-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aluinn)
 [![X](https://img.shields.io/badge/-@notaluinn-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/notaluinn)
-
-
-<div align="center">
-
-
-</div>
 
 </div>
