@@ -5,11 +5,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&repeat=true&lines=Co-founder+%26+researcher+at+Orion+Cognition;UCL+student+%7C+History+%26+Philosophy+of+Science;I+build+with+AI%2C+drones+and+data;Hackathon+regular+%E2%80%94+2nd+place+at+Grok+Bot+London;Founder+%7C+Music+producer" alt="Typing intro" />
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aluinn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aluinn)
-[![Orion Cognition](https://img.shields.io/badge/Orion_Cognition-Co--founder-0b0c0f?style=for-the-badge)](https://www.orioncognition.co.uk/)
-[![Followers](https://img.shields.io/github/followers/aluinn?style=for-the-badge&logo=github&color=24243e)](https://github.com/aluinn)
-![Hackathon](https://img.shields.io/badge/Grok_Bot_London_Hackathon-2nd_Place-7c3aed?style=for-the-badge)
-![Spotify](https://img.shields.io/badge/Spotify-250k%2B_streams-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
+
+
 
 </div>
 
