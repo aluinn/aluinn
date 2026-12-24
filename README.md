@@ -5,8 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&repeat=true&lines=Co-founder+%26+researcher+at+Orion+Cognition;UCL+student+%7C+History+%26+Philosophy+of+Science;I+build+with+AI%2C+drones+and+data;Hackathon+regular+%E2%80%94+2nd+place+at+Grok+Bot+London;Founder+%7C+Music+producer" alt="Typing intro" />
 <br/>
 
-
-
 ## 👋 About me
 
 I study **History & Philosophy of Science at UCL**, and I'm fascinated by how technology shapes knowledge, markets and society. I turn that curiosity into things you can run: AI tools, computer-vision drone projects and data analysis.
