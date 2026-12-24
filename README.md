@@ -7,11 +7,6 @@
 
 
 
-
-</div>
-
----
-
 ## 👋 About me
 
 I study **History & Philosophy of Science at UCL**, and I'm fascinated by how technology shapes knowledge, markets and society. I turn that curiosity into things you can run: AI tools, computer-vision drone projects and data analysis.
