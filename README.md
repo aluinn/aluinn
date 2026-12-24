@@ -23,7 +23,6 @@ I study **History & Philosophy of Science at UCL**, and I'm fascinated by how te
 - 🏆 **2nd place**, Grok Bot Commerce London Hackathon, with **Trim**, an AI tool for vintage and charity shops
 - 🔬 AI researcher at **[Nexus Labs @ UCL](https://studentsunionucl.org/clubs-societies/artificial-intelligence-society)**, UCL AI Society's student-led research division
 - 👕 Founder of **Kori Club**, a drop-based sustainable clothing brand
-- 🧭 Building **[Praxis](https://praxis-investment-intelligence.vercel.app)**, an organisational platform for digital-asset holders
 - 🎛️ Independent artist and producer
 
 ## 🔭 What I'm up to
