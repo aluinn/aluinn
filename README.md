@@ -35,15 +35,6 @@ I study **History & Philosophy of Science at UCL**, and I'm fascinated by how te
 | 🦾 [**Robot Arm Simulator**](https://github.com/aluinn/robot-arm) | An industrial-style arm in your browser that stacks blocks by itself | [Demo](https://aluinn.github.io/robot-arm/) |
 | 🧬 [**Fold**](https://github.com/aluinn/biotech-project) | Search any protein and explore its AlphaFold-predicted 3D structure | [Demo](https://biotech-project-six.vercel.app) |
 
-### More builds
-
-| Project | What it does |
-|---|---|
-| 🏠 [**Room World**](https://github.com/aluinn/meta-developer-hackathon) | Scan a room and get a labelled 3D world to race through or check for access |
-| 👁️ [**Glance**](https://github.com/aluinn/glance) | Control your Mac with your eyes and a pinch, using only the webcam |
-| 🌠 [**Old Skies**](https://github.com/aluinn/oldskies) | The night sky as Ptolemy, Copernicus, Newton and Einstein explained it |
-| 🧪 [**Missing Evidence**](https://github.com/aluinn/Missing-Evidence) | Shows which completed clinical trials have no findable results |
-
 ## Toolbox
 
 ![Python](https://img.shields.io/badge/Python-17122E?style=flat-square&logo=python&logoColor=A78BFA)
