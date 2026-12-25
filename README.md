@@ -2,7 +2,7 @@
 
 # Aluinn McDonald
 
-<img src="typing.svg" alt="Co-founder and researcher at Orion Cognition, UCL student, builder with AI, drones and data" />
+<b>Co-founder & researcher at Orion Cognition · UCL student · I build with AI, drones and data</b>
 
 <br/>
 
