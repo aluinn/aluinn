@@ -26,14 +26,50 @@ I study **History & Philosophy of Science at UCL**, and I'm fascinated by how te
 
 ## Featured projects
 
-| Project | What it does | Link |
-|---|---|---|
-| 🛰️ [**OVERHEAD**](https://github.com/aluinn/overhead) | Every satellite, Starlink train and piece of debris above you, live | [Demo](https://overhead-omega.vercel.app) |
-| 🔴 [**Jezero Rover Agent**](https://github.com/aluinn/Jezero-Rover-Agent) | An autonomous rover exploring real Mars terrain and scoring habitability | [Demo](https://mars-agent-blond.vercel.app) |
-| 🖐️ [**PalmPilot**](https://github.com/aluinn/PalmPilot) | Fly a Ryze Tello drone with hand gestures | [Code](https://github.com/aluinn/PalmPilot) |
-| 🗺️ [**STS Interactive Map**](https://github.com/aluinn/STS-interactive-map) | How scientific ideas travelled between cultures, cities and centuries | [Demo](https://sts-interactive-map.vercel.app) |
-| 🦾 [**Robot Arm Simulator**](https://github.com/aluinn/robot-arm) | An industrial-style arm in your browser that stacks blocks by itself | [Demo](https://aluinn.github.io/robot-arm/) |
-| 🧬 [**Fold**](https://github.com/aluinn/biotech-project) | Search any protein and explore its AlphaFold-predicted 3D structure | [Demo](https://biotech-project-six.vercel.app) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://overhead-omega.vercel.app"><img src="https://raw.githubusercontent.com/aluinn/overhead/main/docs/assets/hero.png" width="100%" alt="OVERHEAD: Earth at night surrounded by satellites" /></a>
+<br/><b>🛰️ OVERHEAD</b><br/>
+Every satellite, Starlink train and piece of debris above you, live.<br/>
+<a href="https://overhead-omega.vercel.app">Live demo</a> · <a href="https://github.com/aluinn/overhead">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://mars-agent-blond.vercel.app"><img src="https://raw.githubusercontent.com/aluinn/Jezero-Rover-Agent/main/docs/assets/jezero-rover-driving-1600x900.jpg" width="100%" alt="Jezero Rover Agent: a rover driving across Martian terrain" /></a>
+<br/><b>🔴 Jezero Rover Agent</b><br/>
+An autonomous rover exploring real Mars terrain and scoring habitability.<br/>
+<a href="https://mars-agent-blond.vercel.app">Live demo</a> · <a href="https://github.com/aluinn/Jezero-Rover-Agent">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/aluinn/PalmPilot"><img src="palmpilot.jpg" width="100%" alt="PalmPilot: a tracked open hand steering a drone upwards" /></a>
+<br/><b>🖐️ PalmPilot</b><br/>
+Fly a Ryze Tello drone with hand gestures.<br/>
+<a href="https://github.com/aluinn/PalmPilot">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sts-interactive-map.vercel.app"><img src="https://raw.githubusercontent.com/aluinn/STS-interactive-map/main/docs/assets/screenshot-globe.png" width="100%" alt="STS Interactive Map: a globe linking scientific ideas between places" /></a>
+<br/><b>🗺️ STS Interactive Map</b><br/>
+How scientific ideas travelled between cultures, cities and centuries.<br/>
+<a href="https://sts-interactive-map.vercel.app">Live demo</a> · <a href="https://github.com/aluinn/STS-interactive-map">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://aluinn.github.io/robot-arm/"><img src="https://raw.githubusercontent.com/aluinn/robot-arm/main/docs/assets/screenshot-autobuild-done.png" width="100%" alt="Robot Arm Simulator: a robot arm beside a pyramid of blocks" /></a>
+<br/><b>🦾 Robot Arm Simulator</b><br/>
+An industrial-style arm in your browser that stacks blocks by itself.<br/>
+<a href="https://aluinn.github.io/robot-arm/">Live demo</a> · <a href="https://github.com/aluinn/robot-arm">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://biotech-project-six.vercel.app"><img src="https://raw.githubusercontent.com/aluinn/biotech-project/main/docs/assets/fold-p53-desktop.png" width="100%" alt="Fold: a predicted 3D protein structure coloured by confidence" /></a>
+<br/><b>🧬 Fold</b><br/>
+Search any protein and explore its AlphaFold-predicted 3D structure.<br/>
+<a href="https://biotech-project-six.vercel.app">Live demo</a> · <a href="https://github.com/aluinn/biotech-project">Code</a>
+</td>
+</tr>
+</table>
 
 ## Toolbox
 
