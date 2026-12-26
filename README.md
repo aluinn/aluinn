@@ -6,7 +6,9 @@
 
 <br/>
 
-[**LinkedIn**](https://linkedin.com/in/aluinn) · [**X (@notaluinn)**](https://x.com/notaluinn) · [**Orion Cognition**](https://www.orioncognition.co.uk/)
+<a href="https://linkedin.com/in/aluinn"><img src="badge-linkedin.png" height="28" alt="LinkedIn" /></a>
+<a href="https://x.com/notaluinn"><img src="badge-x.png" height="28" alt="X" /></a>
+<a href="https://www.orioncognition.co.uk/"><img src="badge-orion.png" height="28" alt="Orion Cognition" /></a>
 
 </div>
 
@@ -71,7 +73,18 @@ Search any protein and explore its AlphaFold-predicted 3D structure.<br/>
 
 ## Toolbox
 
-`Python` `TypeScript` `JavaScript` `Next.js` `Three.js` `OpenCV` `MediaPipe` `Jupyter` `Vercel` `Shopify`
+<p>
+<img src="badge-python.png" height="20" alt="Python" />
+<img src="badge-typescript.png" height="20" alt="TypeScript" />
+<img src="badge-javascript.png" height="20" alt="JavaScript" />
+<img src="badge-nextjs.png" height="20" alt="Next.js" />
+<img src="badge-threejs.png" height="20" alt="Three.js" />
+<img src="badge-opencv.png" height="20" alt="OpenCV" />
+<img src="badge-mediapipe.png" height="20" alt="MediaPipe" />
+<img src="badge-jupyter.png" height="20" alt="Jupyter" />
+<img src="badge-vercel.png" height="20" alt="Vercel" />
+<img src="badge-shopify.png" height="20" alt="Shopify" />
+</p>
 
 <div align="center">
 <br/>
